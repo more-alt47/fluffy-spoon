@@ -1,4 +1,4 @@
 {
-  "description": "fluffy spoon",
-  "kind": "task_summary"
+  "description": "Turn a stock snapshot into a replenishment list.",
+  "kind": "inventory_report"
 }

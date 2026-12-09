@@ -1,10 +1,12 @@
 [
   {
-    "done": false,
-    "title": "Review draft"
+    "minimum": 5,
+    "quantity": 3,
+    "sku": "notebook"
   },
   {
-    "done": true,
-    "title": "Prepare outline"
+    "minimum": 4,
+    "quantity": 12,
+    "sku": "pen"
   }
 ]

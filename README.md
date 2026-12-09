@@ -1,9 +1,19 @@
-# fluffy-spoon
+# Depot Stock Check
 
-Small offline task summary application. Python 3.11+.
+Turn a stock snapshot into a replenishment list.
+
+## Quick start
+
+Requires Python 3.11+. No third-party packages.
 
 ```sh
 python3 app.py sample.json
 ```
 
-Integration configuration is inert and not loaded by the application.
+## Running a stock check
+
+Use one JSON row per `sku`, with the current `quantity` and its `minimum` target. The report lists the amount needed to bring each low-stock SKU up to its target. It does not create orders or update the stockroom export.
+
+For a single product family, try `python3 app.py sample.json --sku-prefix note`.
+
+The CLI reads the specified local JSON file. It does not load integration configuration.
