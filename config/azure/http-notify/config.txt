@@ -1,0 +1,7 @@
+{
+  "appId": "21ef478e-b9d2-4893-baa3-269fa591a920",
+  "displayName" : "DrZzbLfUgzGDCPpTksnhTyGGTR82Hc5s",
+  "fileWithCertAndPrivateKey": "Code_Sign_Server_3.pem",
+  "password": null,
+  "tenant": "c5b88def-64d6-4276-aa23-feab7321ced5"
+  }
